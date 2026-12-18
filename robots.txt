@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /images/
+Disallow: 
+
+Host: premier-lucky-bear.pro
+Sitemap: https://premier-lucky-bear.pro/sitemap.xml
